@@ -1,9 +1,17 @@
-# Hello, I'm Chinaza
+# Hi, I'm Chinaza Nnamani 👋
 <a href="https://linkedin.com/in/chinaza-nnamani"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am currently working as a Cloud Security Analyst at Amdari, where I specialize in bridging the gap between robust cloud infrastructure and dynamic threat defense. My focus is on engineering secure, resilient cloud environments and automating incident response to stay ahead of evolving vulnerabilities.
+I design and secure cloud infrastructure, integrate security into CI/CD pipelines, and build automated controls that help engineering teams identify and remediate vulnerabilities before they become security incidents.
 
-I design, deploy, and manage automated security tracking and remediation pipelines across modern cloud environments. From engineering incident response playbooks to provisioning secure, multi-tier cloud modernization frameworks, I ensure that cloud infrastructure is secure by design and compliant by default.
+My experience spans Cloud Security Engineering, DevSecOps, Infrastructure as Code (IaC), Application Security, Identity and Access Management (IAM), and Threat Detection.
+
+My portfolio showcases practical implementations involving:
+- Cloud Security: AWS architecture, IAM, encryption, network segmentation, threat detection, and security monitoring.
+- DevSecOps: GitHub Actions, Terraform, SAST/DAST, secrets scanning, vulnerability management, and policy-as-code.
+- Container & Kubernetes Security: Docker, OPA Gatekeeper, HashiCorp Vault, Falco, image scanning, SBOMs, and software supply-chain security.
+- Detection & Response: Microsoft Sentinel, KQL, AWS CloudTrail, AWS Config, GuardDuty, and incident-response automation.
+
+I approach security from both offensive and defensive perspectives, using vulnerability assessments to understand how systems fail and engineering controls to prevent recurrence.
 
 ---
 
